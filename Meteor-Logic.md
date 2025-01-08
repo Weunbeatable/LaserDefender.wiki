@@ -1,0 +1,1 @@
+Logic for how meteors functions, the process taken to get there and some associated scripts 
