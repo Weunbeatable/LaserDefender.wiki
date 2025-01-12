@@ -16,3 +16,6 @@ The main logic of the spawner is handled in one function _Create_Meteor_Logic().
 
 
 Finally there are various Getters to allow for access to these values and variables in other functions. 
+
+![image](https://github.com/user-attachments/assets/b720c45c-5212-4191-b8b0-1ab4d741f6fe)
+
